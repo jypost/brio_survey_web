@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>조사 안내</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- <div class="logo">
+                    <img src="images/logo_01.png" alt="로고" class="logo-image">
+                </div> -->
+                <h1>태양광 전주기 기술의 성숙도 종합 분석</h1>
+                <p class="subtitle">전문가 설문조사</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Navigation Tabs -->
+            <div class="tabs">
+                <div class="tab-list">
+                    <button class="tab-trigger active" data-tab="overview">
+                        <!-- <span class="badge badge-secondary">1</span> -->
+                        1. 조사 개요
+                    </button>
+                    <button class="tab-trigger" data-tab="details">
+                        <!-- <span class="badge badge-outline">2</span> -->
+                        2. 기술분야 상세 설명
+                    </button>
+                    <button class="tab-trigger" data-tab="evaluation">
+                        <!-- <span class="badge badge-outline">3</span> -->
+                        3.성숙도 평가툴
+                    </button>
+                </div>
+
+                <!-- Overview Tab Content -->
+                <div class="tab-content active" id="overview">
+                    <!-- Welcome Section -->
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('overview-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">조사 개요</h2>
+                        </div>
+                        <div class="card-content collapsed" id="overview-content">
+                            <p>언녕하세요 <br>태양광 전주기 기술의 성숙도 종합분석 연구 설문조사에 참여해 주셔서 감사합니다. <br> 본 연구는 한국의 태양광 밸류체인 내 주요 기술들의 성숙도를 기술, 시장, 제도, 내재화, 수용성, 공급망 측면에서 종합적으로 분석하는데 목적이 있습니다.</p>
+                        </div>
+                    </div>
+
+                    <!-- Research Background -->
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('research-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">연구 배경 및 목적</h2>
+                        </div>
+                        <div class="card-content collapsed" id="research-content">
+                            <p>본 설문조사는 한국에너지기술평가원 에너지기술정책수립 사업 내 「2025년 에너지기술·산업 생태계 분석」 과제의 일환으로, 국내외 에너지기술·산업 생태계를 종합적으로 분석하고 기술 수준, 산업 경쟁력, 시장 현황을 비교·평가하여 향후 R&D 추진 방향을 도출하기 위해 실시됩니다.</p>
+                            
+                            <div class="highlight-box">
+                                <h4 class="highlight-title">주요 목표</h4>
+                                <ul class="highlight-list">
+                                    <li>• 탄소중립과 에너지 안보 강화</li>
+                                    <li>• 공급망 안정화 및 신산업 육성</li>
+                                    <li>• 상용화 가능성이 높은 핵심기술 개발 전략 마련</li>
+                                    <li>• 글로벌 시장 변화 대응 및 국가 경쟁력 강화</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Solar Technology Analysis -->
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('solar-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">태양광 전주기 / 밸류체인</h2>
+                        </div>
+                        <div class="card-content collapsed" id="solar-content">
+                            <!-- <p>태양광은 국내 재생에너지 확대와 탄소중립 달성을 위한 가장 핵심적인 전원 기술 중 하나로, 발전 단가 경쟁력과 보급 확대 속도 측면에서 중요한 위치를 차지하고 있습니다.</p> -->
+                            <p>태양광은 국내 재생에너지 확대와 탄소중립 달성을 위한 가장 핵심적인 전원 기술 중 하나로, 발전 단가 경쟁력과 보급 확대 속도 측면에서 중요한 위치를 차지하고 있습니다. 그러나 태양광 산업의 성공적인 발전을 위해서는 단순한 설비 보급 확대를 넘어, ① 기술 성숙도(Technology Readiness), ② 시장 수용성(Market Readiness), ③ 제도적 기반(Regulatory Readiness), ④ 조직·내재화 역량(Organizational Readiness), ⑤ 사회적 수용성(Acceptance Readiness), ⑥ 공급망 안정성(Supply Chain Readiness) 등 다각적인 요소를 종합적으로 검토하는 것이 필요합니다. 즉, 태양광 전주기(Value Chain)의 후방산업(태양광 직접구성 장치), 태양광 발전 모듈 분야, 전방산업(태양전지 시스템 설치)에 이르는 전 과정의 균형 있는 성숙도를 파악하는 것이 향후 정책 및 산업 전략 수립의 핵심 과제입니다.
+                            </p>
+                            <!-- <div class="maturity-grid">
+                                <div class="maturity-item maturity-green">
+                                    <div class="maturity-icon">🔧</div>
+                                    <h5>기술 성숙도</h5>
+                                    <p>Technology Readiness</p>
+                                </div>
+                                <div class="maturity-item maturity-blue">
+                                    <div class="maturity-icon">📊</div>
+                                    <h5>시장 수용성</h5>
+                                    <p>Market Readiness</p>
+                                </div>
+                                <div class="maturity-item maturity-purple">
+                                    <div class="maturity-icon">⚖️</div>
+                                    <h5>제도적 기반</h5>
+                                    <p>Regulatory Readiness</p>
+                                </div>
+                                <div class="maturity-item maturity-orange">
+                                    <div class="maturity-icon">🏢</div>
+                                    <h5>조직·내재화</h5>
+                                    <p>Organizational Readiness</p>
+                                </div>
+                                <div class="maturity-item maturity-pink">
+                                    <div class="maturity-icon">👥</div>
+                                    <h5>사회적 수용성</h5>
+                                    <p>Acceptance Readiness</p>
+                                </div>
+                                <div class="maturity-item maturity-indigo">
+                                    <div class="maturity-icon">🔗</div>
+                                    <h5>공급망 안정성</h5>
+                                    <p>Supply Chain Readiness</p>
+                                </div>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <!-- Research Value -->
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('value-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">설문 결과 활용 방안</h2>
+                        </div>
+                        <div class="card-content collapsed" id="value-content">
+                            <p>본 설문조사는 태양광 전주기 밸류체인 내 주요 기술의 성숙도를 종합적으로 평가하기 위해 마련되었습니다.</p>
+                            
+                            <div class="benefits-box">
+                                <!-- <h5>설문 결과 활용 방안</h5> -->
+                                <div class="benefits-list">
+                                    <div class="benefit-item">
+                                        <span class="checkmark">✓</span>
+                                        <span>태양광 기술 및 산업 현황의 체계적 분석 기초자료</span>
+                                    </div>
+                                    <div class="benefit-item">
+                                        <span class="checkmark">✓</span>
+                                        <span>한국형 태양광 밸류체인 경쟁력 강화 전략 수립</span>
+                                    </div>
+                                    <div class="benefit-item">
+                                        <span class="checkmark">✓</span>
+                                        <span>글로벌 협력 전략 및 정책 근거자료 제공</span>
+                                    </div>
+                                    <div class="benefit-item">
+                                        <span class="checkmark">✓</span>
+                                        <span>이해관계자 간 협력 방향 모색</span>
+                                    </div>
+                                    <div class="benefit-item">
+                                        <span class="checkmark">✓</span>
+                                        <span>탄소중립 시대 정책·산업적 시사점 도출</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Call to Action -->
+                    <div class="card cta-card">
+                        <div class="card-content">
+                            <div class="cta-content">
+                                <h3>설문조사 참여</h3>
+                                <p>귀하의 전문적인 의견이 태양광 산업 발전에 큰 도움이 됩니다.</p>
+                                <button class="btn btn-primary">설문조사 시작하기</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Details Tab Content -->
+                <div class="tab-content" id="details">
+                    <!-- <div class="card">
+                        <div class="card-header">
+                            <h2 class="card-title">기술분야 상세 설명</h2>
+                        </div>
+                        <div class="card-content">
+                            <p>기술분야 상세 설명</p>
+                        </div>
+                    </div> -->
+                    <!-- Section 1: 후방산업 -->
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('sub2-1-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">1. 후방산업: 태양광 직접구성 장치</h2>
+                        </div>
+                        <div class="card-content collapsed" id="sub2-1-content">
+                            <div class="table-container">
+                                <table class="tech-table">
+                                    <thead>
+                                        <tr>
+                                            <th>기술</th>
+                                            <th>중분류</th>
+                                            <th colspan="2">소분류</th>
+                                            <th>개념</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td> 폴리실리콘</td>
+                                            <td></td>
+                                            <td colspan="2"></td>
+                                            <td class="concept-col">규소에서 실리콘을 뽑아내는 공정으로 태양전지에서 빛에너지를 전기에너지로 전환시키는 역할을 하는 작은 실리콘 결정체들로 이루어진 물질</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="2">잉곳/웨이퍼</td>
+                                            <td>잉곳</td>
+                                            <td colspan="2"></td>
+                                            <td class="concept-col">태양전지용 고순도 폴리실리콘을 용융한 뒤, 제어된 조건에서 결정화 하여 얻는 대형 벌크 결정</td>
+                                        </tr>
+                                            
+                                        <tr>
+                                            <td>웨이퍼</td>
+                                            <td colspan="2"></td>
+                                            <td class="concept-col">반도체 소자 제조의 기본 기판으로서 고순도 규소(Si)를 정제·단결정으로 성장시켜 얻은 잉곳을 얇게 슬라이싱하여 만든 원판</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="8">태양전지</td>
+                                            <td rowspan="3">실리콘계</td>
+                                            <td rowspan="2">결정계</td>
+                                            <td>단결정</td>
+                                            <td class="concept-col">200 ㎛ 정도의 얇은 단결정 Si 기판</td>
+                                        </tr>
+                                        <tr>
+                                            <td>다결정</td>
+                                            <td class="concept-col">작은 결정이 집합된 다결정 기판</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">박막계</td>
+                                            <td class="concept-col">Si이나 미세결정 박막을 기판 위에 형성</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="3">화합물계</td>
+                                            <td colspan="2">CdTe계</td>
+                                            <td class="concept-col">Cd, Te을 원료로 하는 박막형</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">CIGS계</td>
+                                            <td class="concept-col">Cu, In, Se 등을 원료로 하는 박막형</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">집광계</td>
+                                            <td class="concept-col">Ⅲ 족과 Ⅴ족 원소로 된 화합물 다접합 집광기술</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="2">유기계</td>
+                                            <td colspan="2">페로브스카이트</td>
+                                            <td class="concept-col">ABX₃ 결정구조를 갖는 반도체를 광흡수층으로 쓰는 태양전지</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">유기박막</td>
+                                            <td class="concept-col">유기반도체를 이용하는 박막형</td>
+                                        </tr>
+                    
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 2: 태양광 발전 모듈 -->
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('sub2-2-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">2. 태양광 발전 모듈 분야</h2>
+                        </div>
+                        <div class="card-content collapsed" id="sub2-2-content">
+                            <div class="table-container">
+                                <table class="tech-table">
+                                    <thead>
+                                        <tr>
+                                            <th>기술</th>
+                                            <th>중분류</th>
+                                            <th>개념</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td rowspan="3">태양전지 장비</td>
+                                            <td>태양전지 공정기술</td>
+                                            <td class="concept-col">태양광용 기판(결정질 Si 웨이퍼 등)에 p–n 접합·패시베이션·전극 구조를 형성하여 광전변환 기능의 셀(cell)을 제조하기 위한 단위공정(세정·텍스처링, 도핑/접합, 박막증착, 패터닝, 금속화/소성, 검사·분류) 및 이를 수행하는 공정조건·품질관리 체계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>모듈 공정기술</td>
+                                            <td class="concept-col">제조된 셀을 직·병렬 전기연결(스트링잉/태빙) 한 뒤 적층·라미네이션, 프레이밍, 접속함·케이블 조립, 전기/광학/안전·신뢰성 시험(플래시, EL, 절연·내전압 등)을 거쳐 태양광 발전 모듈로 패키징하는 공정 및 품질관리 체계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>태양전지·모듈 제조장비</td>
+                                            <td class="concept-col">상기 공정을 수행·검증하기 위한 생산설비와 검사/신뢰성 장비 전체</td>
+                                        </tr>
+                                        <tr>
+                                            <td>검사 및 분석장비</td>
+                                            <td></td>
+                                            <td class="concept-col">태양전지·모듈의 PV 셀·모듈의 성능·안전·신뢰성을 측정·평가하는 시험·계측 설비</td>
+                                        </tr>
+                                        <tr>
+                                            <td>자동화 설비</td>
+                                            <td></td>
+                                            <td class="concept-col">물류·검사·설비제어·데이터연계를 자동화해 품질과 생산성, 추적성을 확보하는 통합 하드웨어·소프트웨어 체계</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 3: 전방산업 -->
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('sub2-3-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">3. 전방산업: 태양전지 시스템 설치(EPC)</h2>
+                        </div>
+                        <div class="card-content collapsed" id="sub2-3-content">
+                            <div class="table-container">
+                                <table class="tech-table">
+                                    <thead>
+                                        <tr>
+                                            <th>기술</th>
+                                            <th>중분류</th>
+                                            <th>개념</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>전력제어시스템 (인버터)</td>
+                                            <td></td>
+                                            <td class="concept-col">태양전지에서 생산된 직류전기(DC)를 교류전기(AC)로 바꾸는 기기</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="2">에너지저장장치 (ESS)</td>
+                                            <td>설치</td>
+                                            <td class="concept-col">태양광 연계 에너지저장장치의 기계·전기 설치와 안전·보호·시운전·인허가를 국제/국가표준에 맞춰 구현하는 기술·절차</td>
+                                        </tr>
+                                        <tr>
+                                            <td>모니터링</td>
+                                            <td class="concept-col">태양광 발전설비와 에너지저장장치의 운전 상태 및 전기·광학 성능, 안전 관련 변수를 표준화된 측정 방법과 데이터/정보 모델에 따라 계측·수집·기록하고, 이를 기반으로 실시간 분석·이상 경보·원격 제어를 수행하여 설비의 상호운용성·신뢰성·추적성을 확보하는 통합형 계측·감시·제어 기술</td>
+                                        </tr>
+                                        <tr>
+                                            <td>건설산업 (BOS)</td>
+                                            <td></td>
+                                            <td class="concept-col">모듈을 제외한 모든 시스템 구성품과 이를 구현하기 위한 설계·조달·시공(EPC), 계통연계, 시운전·검사 등 제반 공사·서비스를 통칭</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- <div class="card">
+                            <div class="table-container">
+                                <table class="tech-table">
+                                    <thead>
+                                        <tr>
+                                            <th>기술</th>
+                                            <th>소분류</th>
+                                            <th>개념</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td rowspan="4">태양전지 장비</td>
+                                            <td>태양전지 공정기술</td>
+                                            <td>태양광용 기판(결정질Si 등)에 p-n 접합ㆍ패시베이션ㆍ전극구조를 형성하여 구조 광전환환 기능의 셀을 제조하기 위한 단위공정(세정, 텍스처링, 도핑/확산, 박막증착, 패터닝, 금속화/소성, 검사/분류 등) 및 공정ㆍ품질관리 기법 및 체계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>모듈 공정기술</td>
+                                            <td>제조된 셀을 직/병렬 전기연결(스트링잉/태빙)한 뒤 라미네이션ㆍ프레임ㆍ접속함ㆍ케이블 조립 등을 거쳐 태양광 발전 모듈로 패키징하는 공정 및 품질관리 체계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>태양전지ㆍ모듈 제조장비</td>
+                                            <td>상기 공정을 수행ㆍ검증하기 위한 생산설비와 검사/시험 장비 전체</td>
+                                        </tr>
+                                        <tr>
+                                            <td>검사 및 분석장비 / 자동화 설비</td>
+                                            <td>태양전지ㆍ모듈의 성능ㆍ안전ㆍ신뢰성을 측정ㆍ평가하는 시험ㆍ계측 설비와 물류ㆍ검사ㆍ설비제어ㆍ데이터연계를 자동화해 품질ㆍ생산성ㆍ추적성을 확보하는 통합 하드웨어ㆍ소프트웨어 체계</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <!-- Section 3: 전방산업 -->
+                    <!-- <div class="card">
+                        <div class="card-header">
+                            <h2 class="card-title">(3) 전방산업: 태양전지 시스템 설치(EPC)</h2>
+                        </div>
+                        <div class="card-content">
+                            <div class="table-container">
+                                <table class="tech-table">
+                                    <thead>
+                                        <tr>
+                                            <th>기술</th>
+                                            <th>소분류</th>
+                                            <th>개념</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>전력변환시스템 (인버터)</td>
+                                            <td></td>
+                                            <td>태양전지에서 생산된 직류전기(DC)를 교류전기(AC)로 바꾸는 기기</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="2">에너지 저장장치 (ESS)</td>
+                                            <td>설치</td>
+                                            <td>태양광 연계 에너지저장장치의 기계ㆍ전기 설비와 설치의 안전ㆍ보호ㆍ신호ㆍ인허가를 국제/국가규격에 맞게 구현하는 기술ㆍ절차</td>
+                                        </tr>
+                                        <tr>
+                                            <td>모니터링</td>
+                                            <td>발전설비 및 ESS의 운전 상태ㆍ성능ㆍ안전 등을 실시간으로 감시ㆍ제어하여 설비 최적 운용과 이상감지ㆍ보호를 수행하는 시스템(PCS, EMS 등 포함)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>건설산업 (BOS)</td>
+                                            <td></td>
+                                            <td>모듈을 제외한 모든 시스템 구성품(기초ㆍ구조물ㆍ케이블ㆍ접속반ㆍ시공ㆍEPCㆍ계통연계ㆍ시운전검사 등) 전체 건설공사를 통칭</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div> -->
+                </div>
+
+                <!-- Evaluation Tab Content -->
+                <div class="tab-content" id="evaluation">
+                    <div class="card">
+                        <!-- <div class="card-header"> -->
+                            <!-- <h2 class="card-title">성숙도 평가툴</h2> -->
+                        <!-- </div> -->
+                        <div class="card-content">
+                            <p>태양광 전주기 기술의 성숙도 평가를 진행하기에 앞서 성숙도 종합 분석틀 및 예시에 대해 설명 드리겠습니다. 각 분석틀에 대한 설명을 자세히 읽어 보시고 설문에 응답해 주시기 바랍니다. </p>
+                        </div>
+                        
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('sub3-1-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">Technical Readiness Level (TRL): 기술성숙도/ 기술준비수준</h2>
+                        </div>
+                        <div class="card-content collapsed" id="sub3-1-content">
+                            
+                            <div class="sub3-sub-title">
+                                <p>특정 기술이 제품에 적용되기 전 기술(재료, 부품, 소재 등)의 개발단계 또는 기술성숙 정도를 객관적 지표에 근거하여 측정·평가·비교하기 위한 기준</p>
+                            </div>
+                            <div class="table-container">
+                                <table class="tech-table" style="table-layout: fixed; width: 100%;"">
+                                    <thead>
+                                        <tr>
+                                            <th style="width: 10%;">구분</th>
+                                            <th style="width: 7%;">단계</th>
+                                            <th style="width: 10%;">이름</th>
+                                            <th style="width: 75%;">설명</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td rowspan="2">기초연구</td>
+                                            <td>1</td>
+                                            <td>기초 이룬/실험</td>
+                                            <td class="concept-col">기초 이론/실험 - 기초 이론 정립 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>개념 정립</td>
+                                            <td class="concept-col">개념 정립 - 기술개발 개념 정립 및 아이디어에 대한 특허 출원 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="2">실험</td>
+                                            <td>3</td>
+                                            <td>기본성능검증</td>
+                                            <td class="concept-col">기본성능검증 - 실험실 환경에서 실험 또는 전산 시뮬레이션을 통해 기본 성능이 검증될 수 있는 단계<br>- 개발하려는 부품 또는 시스템의 기본 설계도면을 확보하는 단계 등</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td>부품/시스템 성능검증</td>
+                                            <td class="concept-col">부품/시스템 성능검증 - 시험샘플을 제작하여 핵심성능에 대한 평가가 완료된 단계<br>- 3단계에서 도출된 다양한 결과 중에서 최적의 결과를 선택하는 단계<br>- 컴퓨터 모사가 가능한 경우 최적화를 완료하는 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="2">시제품</td>
+                                            <td>5</td>
+                                            <td>장치/시스템 시제품 제작</td>
+                                            <td class="concept-col">장치/시스템 시제품 제작 - 확정된 공법·재료·시스템의 실험실 시제품 제작 및 성능 평가가 완료된 단계<br>- 개발 대상의 생산을 고려하여 설계하나 실제 제작한 시제품 샘플은 1∼수개 미만인 단계<br>- 경제성을 고려하지 않고 기술의 핵심성능으로만 볼 때, 실제로 판매가 될 수 있는 정도로 목표 성능을 달성한 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td>시제품 성능평가</td>
+                                            <td class="concept-col">시제품 성능평가 - 파일럿 규모(양산의 1/10 정도)의 시제품 제작 및 평가가 완료된 단계<br>- 파일럿 규모 생산품에 대해 생산량, 생산용량, 생산수율, 불량률 등 제시<br>- 파일럿 생산을 위한 대규모 투자가 동반되는 단계<br>- 생산기업이 수요기업 적용환경에 유사하게 자체 현장테스트를 실시하여 목표성능을 만족시킨 단계<br>- 성능평가 결과에 대해 가능하면 공인인증 기관의 성적서 확보</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="2">실용화</td>
+                                            <td>7</td>
+                                            <td>시제품 신뢰성평가</td>
+                                            <td class="concept-col">시제품 신뢰성평가 - 실제 환경에서 성능 검증이 이루어지는 단계<br>- 장치 및 재료개발의 경우 수요업체에서 직접 파일럿 시제품을 현장평가(성능 뿐만 아니라 신뢰성에 대해서도 평가)<br>- 가능하면 KOLAS 인증기관 등의 신뢰성 평가 결과 제출 등</td>
+                                        </tr>
+                                        <tr>
+                                            <td>8</td>
+                                            <td>시제품 인증</td>
+                                            <td class="concept-col">시제품 인증 - 표준화 및 인허가 취득 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>양산</td>
+                                            <td>9</td>
+                                            <td>사업화</td>
+                                            <td class="concept-col">사업화 - 본격적인 양산 및 사업화 단계</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('sub3-2-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">Market Readiness Level (MRL): 시장 성숙도</h2>
+                        </div>
+                        <div class="card-content collapsed" id="sub3-2-content">
+                            <div class="sub3-sub-title">
+                                <p>특정 기술이 시장에 출시되기 전, 시장 진입 준비 정도를 객관적 지표에 근거하여 측정·평가·비교하기 위한 기준</p>
+                            </div>
+                            <div class="table-container">
+                                <table class="tech-table" style="table-layout: fixed; width: 100%;">
+                                    <thead>
+                                        <tr>
+                                            <th style="width: 10%;">단계</th>
+                                            <th style="width: 90%;">설명</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td class="concept-col">시장에서 필요성에 대한 직감이 있는 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td class="concept-col">제품과 시장에 대한 설명이 공식화된 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td class="concept-col">시장의 필요성과 제품의 공급이 구체화된 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td class="concept-col">소규모 파일럿을 통해 시장이 검증된 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td class="concept-col">비즈니스 모델이 명확해진 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td class="concept-col">제품이 제한된 범위 내에서 출시</td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td class="concept-col">고객 만족도 또는 진전을 확인한 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>8</td>
+                                            <td class="concept-col">안정적인 판매가 이루어져 수익 예측이 가능한 단계</td>
+                                        </tr>
+                                        <tr>
+                                            <td>9</td>
+                                            <td class="concept-col">시장이 안정적이거나 성장 중인 단계</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('sub3-3-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">Regulatory Readiness Level (RRL): 제도 성숙도</h2>
+                        </div>
+                        <div class="card-content collapsed" id="sub3-3-content">
+                            <div class="sub3-sub-title">
+                                <p>특정 기술이 제품에 적용되기 전 제도(법률, 규제, 인증 등)의 개발단계 또는 성숙 정도를 객관적 지표에 근거하여 측정·평가·비교하기 위한 기준</p>
+                            </div>
+                            <div class="table-container">
+                                <table class="tech-table" style="table-layout: fixed; width: 100%;">
+                                    <thead>
+                                        <tr>
+                                            <th style="width: 10%;">단계</th>
+                                            <th style="width: 90%;">설명</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td class="concept-col">불확실한 규제 환경: 기술의 규제 측면이 매우 불확실하여 명확한 지침이나 법적 틀이 없음</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td class="concept-col">법률, 규제 제정 필요</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td class="concept-col">규제 해석 필요</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td class="concept-col">인증서/승인 획득의 어려움</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td class="concept-col">접근 가능한 인증서/승인</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td class="concept-col">획득 가능성 높은 인증서/승인</td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td class="concept-col">승인 임박(대부분의 규제 장애가 해결됨)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>8</td>
+                                            <td class="concept-col">일반적인 규제조건 충족(대부분의 규제 프레임워크가 마련됨)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>9</td>
+                                            <td class="concept-col">완전한 규제 승인(모든 필요한 인증서와 법적 틀이 확립됨)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('sub3-4-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">Organizational Readiness Level (ORL): 기술의 내재화</h2>
+                        </div>
+                        <div class="card-content collapsed" id="sub3-4-content">
+                            <div class="sub3-sub-title">
+                                <p>기술의 내재화 및 새로운 기술이 기존 기술, 조직적 관행, 업무 루틴과 얼마나 호환되는지에 관한 개념으로, 개별 기술들이 얼마나 잘 통합되는지를 객관적 지표에 근거하여 측정·평가·비교하기 위한 기준</p>
+                            </div>
+                            <div class="table-container">
+                                <table class="tech-table" style="table-layout: fixed; width: 100%;">
+                                    <thead>
+                                        <tr>
+                                            <th style="width: 10%;">단계</th>
+                                            <th style="width: 90%;">설명</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td class="concept-col">해당 기술이 해당 분야의 기존 관행과 명백하게 단절되는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td class="concept-col">해당 기술이 업무 프로세스나 기존 기술과 어떻게 통합될 지 명확하지 않거나 불분명한 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td class="concept-col">해당 기술이 업무 프로세스나 기존 기술과 어떻게 통합될 지에 대한 구체적인 아이디어가 있는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td class="concept-col">기존 기술과의 통합·병합·대체 방법이 명시적으로 설명되는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td class="concept-col">해당 기술을 업무 프로세스 및 기존 기술과 관련하여 어떻게 통합될지에 대한 구체적인 계획이 있는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td class="concept-col">해당 기술을 활용하기 위해 상당한 대규모·근본적 조직적 변화가 필요한 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td class="concept-col">해당 기술을 활용하기 위해 경미한 조직적 변화가 필요한 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>8</td>
+                                            <td class="concept-col">해당 기술이 기존 프로세스나 기술에 적용되거나 교체될 준비가 되어있을 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>9</td>
+                                            <td class="concept-col">해당 기술이 기존 기술이나 업무 프로세스와 원활하게 작동하는 경우</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('sub3-5-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">Acceptance Readiness Level (ARL): 기술의 수용성 성숙도</h2>
+                        </div>
+                        <div class="card-content collapsed" id="sub3-5-content">
+                            <div class="sub3-sub-title">
+                                <p>특정 기술이 사회적, 정치적, 산업적 맥락에서 얼마나 잘 받아들여질 수 있는지를 평가하는 개념으로, 기술이 각 이해관계자 집단에서 받아들여지는 정도를 객관적 지표에 근거하여 측정·평가·비교하기 위한 기준</p>
+                            </div>
+                            <div class="table-container">
+                                <table class="tech-table" style="table-layout: fixed; width: 100%;">
+                                    <thead>
+                                        <tr>
+                                            <th style="width: 10%;">단계</th>
+                                            <th style="width: 90%;">설명</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td class="concept-col">해당 기술이 불법 또는 수용 불가로 간주됨</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td class="concept-col">해당 기술이 대규모 인구에서 논란의 여지가 있는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td class="concept-col">해당 기술이 일부 집단에서 부적절하거나 원치 않는 기술로 간주되는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td class="concept-col">해당 기술이 주요 산업 내 주요 이해관계자들에 의해 논란의 여지가 있는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td class="concept-col">해당 기술의 사용이 일부 산업 내 주요 이해관계자들에 의해 부적절하거나 원치 않는 것으로 간주되는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td class="concept-col">해당 기술의 사용이 산업 내 일부 부문에서 논란이 되는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td class="concept-col">해당 기술의 사용이 임박하며, 대부분의 장애가 해결된 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>8</td>
+                                            <td class="concept-col">해당 기술이 일반적으로 수용되는 경우</td>
+                                        </tr>
+                                        <tr>
+                                            <td>9</td>
+                                            <td class="concept-col">해당 기술이 사회 전반에서 완전히 수용된 경우</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <button class="toggle-btn collapsed" onclick="toggleContent('sub3-6-content')">
+                                <svg class="toggle-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <h2 class="card-title">Supply Chain Readiness Level (SCRL): 기술의 공급망 성숙도</h2>
+                        </div>
+                        <div class="card-content collapsed" id="sub3-6-content">
+                            <div class="sub3-sub-title">
+                                <p>특정 기술이 상용화되기 전, 해당 기술의 구성요소(재료, 부품, 장비 등)의 조달·유통·공급망 체계 전반이 실제 적용 가능한 수준으로 구축되어 있는지를 객관적 지표에 근거하여 측정·평가·비교하기 위한 기준</p>
+                            </div>
+                            <div class="table-container">
+                                <table class="tech-table" style="table-layout: fixed; width: 100%;">
+                                    <thead>
+                                        <tr>
+                                            <th style="width: 10%;">단계</th>
+                                            <th style="width: 90%;">설명</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td class="concept-col">공급망 주요 구성요소(소부장)의 공급망 리스크 및 필요성이 초기적으로 인지됨</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td class="concept-col">공급망 요소에 대해 초기 공급자 및 잠재적 공급국가 후보군이 분석됨</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td class="concept-col">공급망 요소별 리스크 분석, 단위 공급자 프로파일링, 핵심 소재·부품 수급 시나리오가 문서화됨</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td class="concept-col">주요 소재·부품의 초기 조달·공급망 시범 운영 경험이 존재(제한된 조건에서 공급망의 실행 가능성이 검토됨)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td class="concept-col">특정 지역 내 주요 공급자 네트워크가 형성됨</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td class="concept-col">주요 소재·부품·장비의 국내 공급망이 형성되며, 대체 공급자 및 이중화 방안이 일부 확보됨</td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td class="concept-col">공급망이 다국적 조달 체계로 발전. 공급망 리스크 관리 체계가 마련되고, 주요 글로벌 파트너와 안정적 계약/공급 연계가 존재함</td>
+                                        </tr>
+                                        <tr>
+                                            <td>8</td>
+                                            <td class="concept-col">국제/국내 주요 공급망에서 공급 리스크에 강인하며, 위기에 대응할 수 있는 체계적 운영이 검증됨</td>
+                                        </tr>
+                                        <tr>
+                                            <td>9</td>
+                                            <td class="concept-col">공급망이 완전히 최적화되었고, 디지털화/AI 기반 공급망 관리, 지속가능성, 순환경제형 조달까지 운영됨</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- <div class="card cta-card">
+                        <div class="card-content">
+                            <div class="cta-content">
+                            <p>Technical Readiness Level (TRL): 기술성숙도/ 기술준비수준</p>
+                        </div>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container-footer">
+            <div class="footer-content">
+                <div class="footer-section footer-logos">
+                    <div class="logo-container">
+                        <img src="images/logo_01.png" alt="로고 1" class="footer-logo logo-01">
+                        <img src="images/logo_02.png" alt="로고 2" class="footer-logo logo-02">
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>주관기관</h4>
+                    <p>한국에너지기술평가원</p>
+                    <p>Korea Institute of Energy Technology Evaluation and Planning</p>
+                </div>
+                <div class="footer-section">
+                    <h4>주소 및 연락처</h4>
+                    <p>06175 서울특별시 강남구 테헤란로 114길 14 한국에너지기술평가원</p>
+                    <p>Tel : 02-3469-8400</p>
+                    <p>Fax : 02-555-2430</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright &copy; KETEP. All Rights Reserved.</p>
+                <p>본 설문조사는 연구 목적으로만 사용되며, 개인정보는 보호됩니다.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

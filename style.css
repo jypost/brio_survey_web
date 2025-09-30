@@ -1,0 +1,762 @@
+/* CSS Variables */
+:root {
+    --point-color: rgb(9, 85, 215);
+    --point-color-light: #dbeafe;
+    --point-color-border: #93c5fd;
+    /* --point-color-gradient: linear-gradient(155deg,#4f1cb4, #7248ff,var(--point-color)); */
+    --point-color-gradient: linear-gradient(155deg,#4f1cb4, #7248ff,#7248ff);
+    /* --point-color-gradient: linear-gradient(155deg,#ffffff, #ffffff,#ffffff); */
+    --point-color-gradient-hover: linear-gradient(155deg,#1d0c3f, #9275f2, #171f71);
+    --point-color-opacity-bg: #f1fcff;
+    /* 로고 간격 조절 */
+    --logo-gap-desktop: 30px;
+    --logo-gap-mobile: 30px;
+}
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #1f2937;
+    /* background-color: #f9fafb; */
+    background-color: #f1f1f1;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+    width: 100%;
+    overflow-x: hidden;
+}
+.container-footer {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 24px;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Header */
+.header {
+    background: var(--point-color-gradient);
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    text-align: center;
+    padding: 32px 0;
+}
+
+.header-content h1 {
+    font-size: 32px;
+    font-weight: 600;
+    /* color: #111827; */
+    color: rgb(255, 255, 255);
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #e6e6e6;
+}
+
+.logo {
+    margin-bottom: 8px;
+}
+
+.logo-image {
+    width: 100px;
+}
+/* Main */
+.main {
+    padding: 32px 0;
+    flex: 1;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Tabs */
+.tabs {
+    width: 100%;
+}
+
+.tab-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 32px;
+    background: white;
+    border-radius: 8px;
+    /* padding: 4px; */
+    border: 1px solid #e5e7eb;
+}
+
+.tab-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    color: #6b7280;
+    font-size: 16px;
+}
+
+.tab-trigger:hover {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.tab-trigger.active {
+    background: var(--point-color-gradient);
+    color: white;
+}
+
+.tab-trigger.active .badge {
+    background: white;
+    color: #111827;
+}
+
+/* Badges */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 50%;
+    text-align: center;
+}
+
+.badge-secondary {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+.badge-outline {
+    background: transparent;
+    color: #6b7280;
+    border: 1px solid #d1d5db;
+}
+
+/* Tab Content */
+.tab-content {
+    display: none;
+    animation: fadeIn 0.3s ease-in;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cards */
+.card {
+    background: white;
+    border-radius: 8px;
+    /* border: 1px solid #e5e7eb; */
+    margin-bottom: 32px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 24px 24px 0 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.card-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 16px;
+}
+
+.card-content {
+    padding: 24px 24px 24px 24px;
+}
+
+.card-content p {
+    margin-bottom: 16px;
+    color: #4b5563;
+    line-height: 1.7;
+}
+
+.card-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Toggle Button */
+.toggle-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+    flex-shrink: 0;
+    margin-bottom: 14px;
+}
+
+.toggle-btn:hover {
+    background-color: #f3f4f6;
+}
+
+.toggle-icon {
+    width: 60px;
+    height: 60px;
+    color: #6b7280;
+    transition: transform 0.2s ease;
+}
+
+.toggle-btn.collapsed .toggle-icon {
+    transform: rotate(-90deg);
+}
+
+.card-content.collapsed {
+    display: none;
+}
+
+/* 접힌 상태일 때 카드 헤더에 아래쪽 padding 추가 */
+.card-content.collapsed + .card-header,
+.card:has(.card-content.collapsed) .card-header {
+    padding-bottom: 10px;
+}
+
+/* Highlight Box */
+.highlight-box {
+    /* background: #dbeafe; */
+    background: #e9f3ff;
+    border-radius: 8px;
+    padding: 24px;
+    margin-top: 16px;
+}
+
+.highlight-title {
+    color: #1e40af;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.highlight-list {
+    list-style: none;
+    padding: 0;
+}
+
+.highlight-list li {
+    color: #1e3a8a;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* Maturity Grid */
+.maturity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.maturity-item {
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.maturity-item:hover {
+    transform: translateY(-2px);
+}
+
+.maturity-icon {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.maturity-item h5 {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.maturity-item p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Maturity Item Colors */
+.maturity-green {
+    background: #ecfdf5;
+    border: 1px solid #d1fae5;
+}
+.maturity-green h5 { color: #065f46; }
+.maturity-green p { color: #047857; }
+
+.maturity-blue {
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+}
+.maturity-blue h5 { color: #1e40af; }
+.maturity-blue p { color: #2563eb; }
+
+.maturity-purple {
+    background: #faf5ff;
+    border: 1px solid #e9d5ff;
+}
+.maturity-purple h5 { color: #7c2d12; }
+.maturity-purple p { color: #9333ea; }
+
+.maturity-orange {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+}
+.maturity-orange h5 { color: #9a3412; }
+.maturity-orange p { color: #ea580c; }
+
+.maturity-pink {
+    background: #fdf2f8;
+    border: 1px solid #fce7f3;
+}
+.maturity-pink h5 { color: #be185d; }
+.maturity-pink p { color: #ec4899; }
+
+.maturity-indigo {
+    background: #eef2ff;
+    border: 1px solid #c7d2fe;
+}
+.maturity-indigo h5 { color: #3730a3; }
+.maturity-indigo p { color: #6366f1; }
+
+/* Benefits Box */
+.benefits-box {
+    background: #f9fafb;
+    border-radius: 8px;
+    padding: 24px;
+    margin-top: 16px;
+}
+
+.benefits-box h5 {
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #111827;
+}
+
+.benefits-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.checkmark {
+    color: #059669;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+/* sub3-sub-title */
+.sub3-sub-title {
+    padding: 18px;
+    background: #e6f1ff;
+    border-color: #6b9fdb;
+    border-radius: 8px;
+}
+
+/* CTA Card */
+.cta-card {
+    margin-top: 60px;
+    /* background: #dbeafe; */
+    /* background: #dbeafe; */
+    background: #ffffff;
+    /* background: var(--point-color-opacity-bg); */
+    /* border-color: #93c5fd; */
+    border: 0.5px solid;
+    border-color: #e1e1e1;
+}
+
+.cta-content {
+    text-align: center;
+    padding: 8px 0;
+}
+
+.cta-content h3 {
+    color: #1e40af;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.cta-content p {
+    color: #1e3a8a;
+    margin-bottom: 16px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    font-weight: 500;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.btn-primary {
+    /* background: var(--point-color-gradient); */
+    /* background: #4277e8; */
+    background: #4065b5;
+    color: white;
+}
+
+.btn-primary:hover {
+    /* background: #1d4ed8; */
+    /* background: var(--point-color-gradient-hover); */
+    background: #0a267a;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: #f3f4f6;
+    color: #374151;
+    border: 1px solid #d1d5db;
+}
+
+.btn-secondary:hover {
+    background: #e5e7eb;
+}
+
+/* Table Styles */
+.table-container {
+    overflow-x: auto;
+    margin-top: 16px;
+    max-width: 100%;
+}
+
+.tech-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.tech-table th {
+    background: #f9fafb;
+    padding: 12px 16px;
+    text-align: center;
+    font-weight: 600;
+    color: #374151;
+    border-bottom: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+}
+
+.tech-table th:last-child {
+    border-right: none;
+}
+
+.tech-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f3f4f6;
+    border-right: 1px solid #f3f4f6;
+    color: #4b5563;
+    line-height: 1.5;
+    vertical-align: top;
+    text-align: left;
+}
+
+.tech-table td:last-child {
+    border-right: none;
+}
+
+.tech-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tech-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* 컬럼별 크기 설정 */
+.tech-table th:nth-child(1),  /* 기술 */
+.tech-table td:nth-child(1) {
+    width: 10%;
+}
+
+.tech-table th:nth-child(2),  /* 중분류 */
+.tech-table td:nth-child(2) {
+    width: 10%;
+}
+
+.tech-table th:nth-child(3),  /* 소분류 1 */
+.tech-table td:nth-child(3) {
+    width: 10%;
+}
+
+.tech-table th:nth-child(4),  /* 소분류 2 */
+.tech-table td:nth-child(4) {
+    width: 10%;
+}
+
+.tech-table th:nth-child(5),  /* 개념 */
+.tech-table td:nth-child(5) {
+    width: 60%;
+}
+
+/* 기술, 중분류, 소분류 컬럼만 가운데 정렬 */
+.tech-table td:nth-child(1),  /* 기술 */
+.tech-table td:nth-child(2),  /* 중분류 */
+.tech-table td:nth-child(3),  /* 소분류 1 */
+.tech-table td:nth-child(4) { /* 소분류 2 */
+    text-align: center;
+}
+
+/* 개념 컬럼 왼쪽 정렬 */
+.tech-table .concept-col {
+    text-align: left !important;
+}
+
+/* sub2-2-content 테이블 컬럼별 크기 설정 */
+#sub2-2-content .tech-table th:nth-child(1),  /* 기술 */
+#sub2-2-content .tech-table td:nth-child(1) {
+    width: 15%;
+}
+
+#sub2-2-content .tech-table th:nth-child(2),  /* 중분류 */
+#sub2-2-content .tech-table td:nth-child(2) {
+    width: 20%;
+}
+
+#sub2-2-content .tech-table th:nth-child(3),  /* 개념 */
+#sub2-2-content .tech-table td:nth-child(3) {
+    width: 65%;
+}
+
+/* sub2-3-content 테이블 컬럼별 크기 설정 */
+#sub2-3-content .tech-table {
+    table-layout: fixed;
+}
+
+#sub2-3-content .tech-table th:nth-child(1),  /* 기술 */
+#sub2-3-content .tech-table td:nth-child(1) {
+    width: 20%;
+}
+
+#sub2-3-content .tech-table th:nth-child(2),  /* 중분류 */
+#sub2-3-content .tech-table td:nth-child(2) {
+    width: 10%;
+}
+
+#sub2-3-content .tech-table th:nth-child(3),  /* 개념 */
+#sub2-3-content .tech-table td:nth-child(3) {
+    width: 70%;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .header-content {
+        padding: 24px 0;
+    }
+
+    .header-content h1 {
+        font-size: 24px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+
+    .tab-list {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .tab-trigger {
+        justify-content: flex-start;
+        padding: 16px;
+    }
+
+    .maturity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-header,
+    .card-content {
+        padding: 16px;
+    }
+
+    .card-header {
+        padding-bottom: 0;
+    }
+
+    .tech-table {
+        font-size: 14px;
+    }
+
+    .tech-table th,
+    .tech-table td {
+        padding: 8px 12px;
+    }
+}
+
+/* Footer */
+.footer {
+    background: #ffffff;
+    color: #374151;
+    margin-top: auto;
+    /* border-top: 1px solid #e5e7eb; */
+    /* box-shadow: 0 -1px 3px 0 rgba(0, 0, 0, 0.1); */
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.footer-section h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #111827;
+}
+
+.footer-section p {
+    margin-bottom: 8px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.footer-logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-container {
+    display: flex;
+    gap: var(--logo-gap-desktop);
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: left;
+}
+
+.footer-logo {
+    width: auto;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.footer-logo:hover {
+    opacity: 1;
+}
+
+/* 개별 로고 사이즈 조절 */
+.footer-logo.logo-01 {
+    height: 40px; /* logo_01.png 높이 조절 */
+}
+
+.footer-logo.logo-02 {
+    height: 50px; /* logo_02.png 높이 조절 */
+}
+
+.footer-bottom {
+    border-top: 1px solid #e5e7eb;
+    padding: 24px 0;
+    text-align: center;
+    background: #ffffff;
+}
+
+.footer-bottom p {
+    margin-bottom: 8px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.footer-bottom p:last-child {
+    margin-bottom: 0;
+}
+
+/* Footer Responsive */
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px 0;
+    }
+    
+    .footer-section h4 {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+    
+    .footer-section p {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+    
+    .logo-container {
+        gap: var(--logo-gap-mobile);
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+    
+    /* 모바일에서 개별 로고 사이즈 조절 */
+    .footer-logo.logo-01 {
+        height: 40px; /* 모바일에서 logo_01.png 높이 조절 */
+    }
+    
+    .footer-logo.logo-02 {
+        height: 45px; /* 모바일에서 logo_02.png 높이 조절 */
+    }
+}
